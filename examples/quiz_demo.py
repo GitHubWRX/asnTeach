@@ -6,6 +6,12 @@
 
 import sys
 import os
+
+# Fix Windows console Unicode encoding
+if sys.platform == 'win32':
+    import io
+    sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
+
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'src'))
 
 from quiz import QuizEngine, DecodingChallenge, PracticeMode

@@ -75,6 +75,32 @@ asnTeach/
 
 共 **40 个测试用例**，全部通过 ✅
 
+## 持续集成 (CI)
+
+本项目配置了 GitHub Actions CI，每次提交自动运行测试。
+
+### CI 检查项
+
+- ✅ 运行 40 个单元测试
+- ✅ 验证示例代码可执行
+- ✅ 验证主程序可启动
+- ✅ 代码风格检查（flake8）
+
+### 本地运行 CI 检查
+
+提交前可在本地运行检查：
+
+```bash
+# Windows PowerShell
+.\scripts\pre_commit_check.ps1
+
+# Linux/Mac
+chmod +x scripts/pre_commit_check.sh
+./scripts/pre_commit_check.sh
+```
+
+详见 [CI 配置指南](docs/CI_GUIDE.md)
+
 ## 接口限制
 
 本程序为本地教学工具，无外部 API 调用限制。
