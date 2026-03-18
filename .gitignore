@@ -36,7 +36,14 @@ env/
 # Test outputs
 test_output.txt
 *.log
+.coverage
+htmlcov/
+.pytest_cache/
 
 # OS
 .DS_Store
 Thumbs.db
+
+# Local config
+.env
+*.local
